@@ -1,0 +1,76 @@
+*{
+	padding:0;
+	margin:0;
+	box-sizing:border-box;
+}
+/* div{ */
+	
+	/* color:#000; */
+	
+/* } */
+/* p{ */
+	/* border:2px dotted red ; */
+	/* margin:20px; */
+	/* padding:20px; */
+/* } */
+/* div p:first-child{ */
+	/* background-color:gold; */
+	/* color:purple; */
+/* } */
+/* div span:last-child{ */
+	/* background-color:purple; */
+/* } */
+/* div p:nth-child(6){ */
+	/* background-color:gray; */
+/* } */
+/* div p:nth-child(2n){ */
+	/* background-color:green; */
+/* } */
+/* div p:nth-child(2n+1){ */
+	/* background-color:lime; */
+/* } */
+
+/* span{ */
+	/* display:inline-block; */
+/* } */
+/* p, span{ */
+	/* padding:20px; */
+	/* margin:20px; */
+	/* border:2px siolid red; */
+	/* background-color:purple; */
+	/* color:#fff; */
+/* } */
+/* .infosection p:first-of-type{ */
+	/* background-color:yellow; */
+/* } */
+/* .infosection span:last-of-type{ */
+	/* background-color:gold; */
+/* } */
+/* .infosection :nth-of-type(4){ */
+	/* background-color:green; */
+/* } */
+
+/* p{ */
+	/* margin:20px; */
+	/* padding:20px; */
+	/* background-color:purple; */
+/* } */
+/* .infosection p:active{ */
+	/* background-color:#000; */
+/* } */
+ /* input{ */
+	 /* padding:20px; */
+ /* } */
+/* .infosection input:focus{ */
+	/* background-color:blue; */
+/* } */
+ 
+.box{
+	 width:400px;
+	 height:400px;
+	 background-color:purple;
+	 transition:all  0.7s linear;
+ }
+ .boxInfo .box:hover{
+	 width:600px;
+ }

@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1{
+    color: blue;
+   
+}
+.info ,h1,span{
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+}
+.info span{
+    display: inline-block;
+    color: aqua;
+    padding: 20px;
+
+}
+.info h1::after{
+    content:'...after';
+    color: gold;
+}
+.info h1::before{
+    content:'before...';
+    color: brown;
+}
+.demo p{
+    background-color: lightslategray;
+    padding: 30px;
+}
+.demo p::first-line{
+    color: tomato;
+}
+.demo p::first-letter{
+    color: blue;
+}
+.info span::after{
+    font-family:'font-awesome';
+}
+.info span::before{
+    font-family:'font-awesome';
+}
+.info span:hover{
+    background-color: green;
+}
